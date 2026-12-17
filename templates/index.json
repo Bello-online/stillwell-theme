@@ -139,6 +139,38 @@
         "padding_bottom": 48
       }
     },
+    "1797488449538499fa": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_58bcfaa_3YtPgP": {
+          "type": "ai_gen_block_58bcfaa",
+          "settings": {
+            "heading": "See Perch In Real Time",
+            "desktop_width_percent": 100,
+            "video_title_1": "",
+            "video_1": "shopify://files/videos/1217 edit (1).mp4",
+            "video_url_1": "",
+            "video_title_2": "",
+            "video_2": "shopify://files/videos/1217 edited (3).mp4",
+            "video_url_2": "",
+            "video_title_3": "",
+            "video_3": "shopify://files/videos/1217 (1)(2).mp4",
+            "video_url_3": "",
+            "video_title_4": "",
+            "video_4": "shopify://files/videos/1217 edited  (2).mp4",
+            "video_url_4": "",
+            "video_title_5": "",
+            "video_5": "shopify://files/videos/1217 (1)(1).mp4",
+            "video_url_5": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_58bcfaa_3YtPgP"
+      ],
+      "settings": {}
+    },
     "product": {
       "type": "featured-product",
       "blocks": {
@@ -658,6 +690,7 @@
     "hero",
     "trust",
     "features",
+    "1797488449538499fa",
     "product",
     "scenes",
     "specs",
