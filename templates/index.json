@@ -13,7 +13,7 @@
       "type": "perch-hero",
       "settings": {
         "image": "shopify://shop_images/perch-hero-9.jpg",
-        "overlay_opacity": 60,
+        "overlay_opacity": 50,
         "content_position": "left",
         "eyebrow": "Induction speaker stand",
         "heading": "Set your phone down. The sound comes on.",
@@ -29,7 +29,7 @@
         "trust_3": "12-month warranty",
         "color_scheme": "scheme-1",
         "padding_top": 96,
-        "padding_bottom": 96
+        "padding_bottom": 104
       }
     },
     "trust": {
@@ -198,9 +198,12 @@
             "swatch_shape": "none"
           }
         },
-        "quantity_selector": {
-          "type": "quantity_selector",
-          "settings": {}
+        "kaching_bundles_app_block_qtEc4L": {
+          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+          "settings": {
+            "product": "{{section.settings.product}}",
+            "manual_deal_block_id": ""
+          }
         },
         "buy_buttons": {
           "type": "buy_buttons",
@@ -221,7 +224,7 @@
         "title",
         "price",
         "variant_picker",
-        "quantity_selector",
+        "kaching_bundles_app_block_qtEc4L",
         "buy_buttons",
         "summary"
       ],
