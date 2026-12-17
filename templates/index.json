@@ -240,6 +240,55 @@
         "padding_bottom": 64
       }
     },
+    "trust_bar_HWr88D": {
+      "type": "trust-bar",
+      "blocks": {
+        "item_gqmxL3": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "heading": "Fast, Free and Tracked shipping",
+            "text": ""
+          }
+        },
+        "item_VXiDFn": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "heading": "Life-Time Warranty",
+            "text": ""
+          }
+        },
+        "item_QwMKfC": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "heading": "Secure checkout",
+            "text": "Shop Pay, Apple Pay, PayPal"
+          }
+        },
+        "item_dcjPRJ": {
+          "type": "item",
+          "settings": {
+            "icon": "check_mark",
+            "heading": "60-DAY RISK-FREE TRIAL",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_gqmxL3",
+        "item_VXiDFn",
+        "item_QwMKfC",
+        "item_dcjPRJ"
+      ],
+      "name": "Trust bar",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "padding_top": 56,
+        "padding_bottom": 60
+      }
+    },
     "scenes": {
       "type": "perch-scenes",
       "blocks": {
@@ -692,6 +741,7 @@
     "features",
     "1797488449538499fa",
     "product",
+    "trust_bar_HWr88D",
     "scenes",
     "specs",
     "stats",
