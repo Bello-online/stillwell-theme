@@ -24,12 +24,12 @@
         "button_link": "",
         "button_label_2": "How it works",
         "button_link_2": "/#how-it-works",
-        "trust_1": "5–8 day shipping in Canada",
-        "trust_2": "30-day returns",
-        "trust_3": "12-month warranty",
+        "trust_1": "Fast, Free and Tracked shipping",
+        "trust_2": "Life-Time Warranty",
+        "trust_3": "60-DAY RISK-FREE TRIAL",
         "color_scheme": "scheme-4",
-        "padding_top": 96,
-        "padding_bottom": 104
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "trust": {
@@ -39,15 +39,15 @@
           "type": "item",
           "settings": {
             "icon": "truck",
-            "heading": "Tracked shipping",
-            "text": "5–8 days across Canada"
+            "heading": "Fast, Free and Tracked shipping",
+            "text": ""
           }
         },
         "returns": {
           "type": "item",
           "settings": {
             "icon": "return",
-            "heading": "30-day returns",
+            "heading": "60-DAY RISK-FREE TRIAL",
             "text": "Send it back, no explanation needed"
           }
         },
@@ -55,7 +55,7 @@
           "type": "item",
           "settings": {
             "icon": "check_mark",
-            "heading": "12-month warranty",
+            "heading": "Life-Time Warranty",
             "text": "Replacement on defects, keep the old one"
           }
         },
