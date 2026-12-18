@@ -292,6 +292,65 @@
         "padding_bottom": 60
       }
     },
+    "multirow_dba3hF": {
+      "type": "multirow",
+      "blocks": {
+        "row_jpjCFr": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Dec_18_2026_12_59_25_AM-3.png",
+            "caption": "A Gift Everyone Can Enjoy",
+            "heading": "&nbsp;<strong>The Gift They'll Actually Use</strong>&nbsp;",
+            "text": "<p><br/>Looking for something a little different? This multifunctional speaker makes a thoughtful gift for music lovers, tech enthusiasts and anyone who loves practical gadgets. Fun, functional and suitable for almost any occasion.<br/><br/></p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_kMmWM6": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Dec_18_2026_12_59_26_AM-5.png",
+            "caption": "",
+            "heading": "Still Fighting Bluetooth Menus?",
+            "text": "<p>You know the struggle. You're cooking and want to listen to your favourite podcast or take a quick hands-free call, but your phone speaker just isn't loud enough. Then comes the hassle of opening Bluetooth settings, waiting for devices to connect, and dealing with frustrating connection drops. It's a small everyday inconvenience that shouldn't have to interrupt your routine.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_gHCBGw": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Dec_18_2026_12_59_23_AM-1.png",
+            "caption": "One Speaker, Five Useful Features",
+            "heading": "&nbsp;<strong>More Than Just a Speaker</strong>&nbsp;",
+            "text": "<p><br/>Bring your music to life with a clever 5-in-1 companion. Enjoy high-quality sound, wireless Bluetooth connectivity, induction audio, a convenient phone stand, emergency charging and built-in LED lighting – all in one compact device.<br/><br/></p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_jpjCFr",
+        "row_kMmWM6",
+        "row_gHCBGw"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "image_layout": "alternate-left",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-5",
+        "row_color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "scenes": {
       "type": "perch-scenes",
       "blocks": {
@@ -349,7 +408,7 @@
       "settings": {
         "heading": "Where it ends up living",
         "subheading": "<p>The same stand, four places. It weighs under half a kilo, so it moves with you.</p>",
-        "color_scheme": "scheme-4",
+        "color_scheme": "scheme-2",
         "padding_top": 48,
         "padding_bottom": 48
       }
@@ -745,6 +804,7 @@
     "1797488449538499fa",
     "product",
     "trust_bar_HWr88D",
+    "multirow_dba3hF",
     "scenes",
     "specs",
     "stats",
