@@ -546,6 +546,58 @@
         "padding_bottom": 48
       }
     },
+    "testimonials_TgY9hn": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_7aLmzP": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "title": "Finally, No More Pairing Menus",
+            "quote": "<p>I just set my phone down and the sound is instantly huge. Perfect for my home office desk. The heavy hinge actually holds my iPad Pro without sagging.<br/><br/></p>",
+            "author": "Jordan K.",
+            "verified": true
+          }
+        },
+        "testimonial_Bdr4xK": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "title": "Saved My Kitchen Sanity",
+            "quote": "<p>I can actually hear my recipe videos over the frying pan now. No messy cords, and it charges my phone while I cook. Best kitchen gadget I own.<br/><br/></p>",
+            "author": "Susan T.",
+            "verified": true
+          }
+        },
+        "testimonial_Dtm7jR": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "title": "Solid Build, Great Sound",
+            "quote": "<p>Tired of flimsy stands that tip over. This thing is built like a tank. The induction audio is basically magic, and the battery lasts all day.<br/><br/></p>",
+            "author": "Carlton B.",
+            "verified": true
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_7aLmzP",
+        "testimonial_Bdr4xK",
+        "testimonial_Dtm7jR"
+      ],
+      "name": "Testimonials",
+      "settings": {
+        "eyebrow": "What customers say",
+        "heading": "Rated 4.8 out of 5",
+        "heading_size": "h1",
+        "subheading": "",
+        "verified_label": "Verified buyer",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
     "179320331728a71ac8": {
       "type": "apps",
       "blocks": {
@@ -600,6 +652,7 @@
     "testimonials",
     "trust",
     "comparison_table_nhDDJE",
+    "testimonials_TgY9hn",
     "179320331728a71ac8",
     "17974972517cd2c1bd"
   ]
