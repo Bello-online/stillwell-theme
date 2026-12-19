@@ -129,7 +129,7 @@
         "media_size": "medium",
         "constrain_to_viewport": true,
         "media_fit": "contain",
-        "gallery_layout": "stacked",
+        "gallery_layout": "thumbnail",
         "mobile_thumbnails": "hide",
         "media_position": "left",
         "image_zoom": "lightbox",
@@ -137,6 +137,92 @@
         "enable_video_looping": false,
         "padding_top": 36,
         "padding_bottom": 24
+      }
+    },
+    "1797659780aa24a482": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_3be59d5_azgb7X": {
+          "type": "ai_gen_block_3be59d5",
+          "settings": {
+            "heading": "See Perch In Real Time",
+            "desktop_width_percent": 100,
+            "video_1": "shopify://files/videos/1217 edit (1).mp4",
+            "video_1_title": "",
+            "video_2": "shopify://files/videos/1217 edited (3).mp4",
+            "video_2_title": "",
+            "video_3": "shopify://files/videos/1217 (1)(1).mp4",
+            "video_3_title": "",
+            "video_4": "shopify://files/videos/1217 edited  (2).mp4",
+            "video_4_title": "",
+            "video_5": "shopify://files/videos/1217 (1)(2).mp4",
+            "video_5_title": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_3be59d5_azgb7X"
+      ],
+      "settings": {}
+    },
+    "multirow_D9MniW": {
+      "type": "multirow",
+      "blocks": {
+        "row_yBDELk": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Dec_18_2026_12_59_25_AM-3.png",
+            "caption": "A Gift Everyone Can Enjoy",
+            "heading": "<strong>&nbsp;The Gift They'll Actually Use</strong>",
+            "text": "<p>Looking for something a little different? This multifunctional speaker makes a thoughtful gift for music lovers, tech enthusiasts and anyone who loves practical gadgets. Fun, functional and suitable for almost any occasion.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_cRA6Be": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Dec_18_2026_12_59_26_AM-5.png",
+            "caption": "",
+            "heading": "&nbsp;Still Fighting Bluetooth Menus?&nbsp;",
+            "text": "<p>You know the struggle. You're cooking and want to listen to your favourite podcast or take a quick hands-free call, but your phone speaker just isn't loud enough. Then comes the hassle of opening Bluetooth settings, waiting for devices to connect, and dealing with frustrating connection drops. It's a small everyday inconvenience that shouldn't have to interrupt your routine.<br/><br/></p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_FDWGNF": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Dec_18_2026_12_59_23_AM-1.png",
+            "caption": "One Speaker, Five Useful Features ",
+            "heading": "&nbsp; <strong>More Than Just a Speaker</strong>&nbsp;",
+            "text": "<p>Bring your music to life with a clever 5-in-1 companion. Enjoy high-quality sound, wireless Bluetooth connectivity, induction audio, a convenient phone stand, emergency charging and built-in LED lighting – all in one compact device.<br/><br/></p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_yBDELk",
+        "row_cRA6Be",
+        "row_FDWGNF"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "image_layout": "alternate-left",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "features": {
@@ -385,6 +471,81 @@
         "padding_bottom": 40
       }
     },
+    "comparison_table_nhDDJE": {
+      "type": "comparison-table",
+      "blocks": {
+        "row_8jVAkd": {
+          "type": "row",
+          "settings": {
+            "feature": "Devices on the nightstand",
+            "us": true,
+            "us_text": "One",
+            "them": false,
+            "them_text": "Speaker, stand and a lamp"
+          }
+        },
+        "row_H8NC49": {
+          "type": "row",
+          "settings": {
+            "feature": "Getting sound out of your phone",
+            "us": true,
+            "us_text": "Lean it on the stand",
+            "them": false,
+            "them_text": "Pair, wait, re-pair"
+          }
+        },
+        "row_Vy3ibw": {
+          "type": "row",
+          "settings": {
+            "feature": "Holds a tablet",
+            "us": true,
+            "us_text": "Up to 75 degrees, foot folds out",
+            "them": false,
+            "them_text": "Phone only, or not at all"
+          }
+        },
+        "row_LT6x7a": {
+          "type": "row",
+          "settings": {
+            "feature": "Power",
+            "us": true,
+            "us_text": "1500 mAh, USB charging",
+            "them": false,
+            "them_text": "Wall plug or coin cells"
+          }
+        },
+        "row_bNLjbW": {
+          "type": "row",
+          "settings": {
+            "feature": "Light you can switch off",
+            "us": true,
+            "us_text": "Yes",
+            "them": false,
+            "them_text": "Always on, or none"
+          }
+        }
+      },
+      "block_order": [
+        "row_8jVAkd",
+        "row_H8NC49",
+        "row_Vy3ibw",
+        "row_LT6x7a",
+        "row_bNLjbW"
+      ],
+      "name": "Comparison table",
+      "settings": {
+        "heading": "Why people switch",
+        "heading_size": "h1",
+        "subheading": "",
+        "us_label": "",
+        "them_label": "Typical alternative",
+        "button_label": "Shop now",
+        "button_link": "",
+        "color_scheme": "",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
     "179320331728a71ac8": {
       "type": "apps",
       "blocks": {
@@ -432,10 +593,13 @@
   },
   "order": [
     "main",
+    "1797659780aa24a482",
+    "multirow_D9MniW",
     "features",
     "specs",
     "testimonials",
     "trust",
+    "comparison_table_nhDDJE",
     "179320331728a71ac8",
     "17974972517cd2c1bd"
   ]
