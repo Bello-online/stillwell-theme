@@ -357,7 +357,7 @@
         "tablet": {
           "type": "scene",
           "settings": {
-            "image": "shopify://shop_images/perch-scene-tablet-5.jpg",
+            "image": "shopify://shop_images/2c017c8c-8044-46d5-b1f6-80f0c571bff4.png",
             "room": "Tablet",
             "heading": "A full-size tablet, hands free",
             "text": "Open the foot and the stand takes a tablet in landscape. Recipes in the kitchen, a film on the balcony, no outlet needed.",
@@ -368,7 +368,7 @@
         "movie": {
           "type": "scene",
           "settings": {
-            "image": "shopify://shop_images/perch-scene-devices-6.jpg",
+            "image": "shopify://shop_images/49127d78-b3fb-474a-83e6-d13836a15cde.png",
             "room": "Any device",
             "heading": "Phone by induction, everything else by Bluetooth",
             "text": "Laptop, tablet or a second phone pair over Bluetooth 5.4. Your own phone just leans on the stand.",
