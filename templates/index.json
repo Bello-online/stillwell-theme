@@ -13,7 +13,7 @@
       "type": "perch-hero",
       "settings": {
         "image": "shopify://shop_images/christmas_speaker_banner_1500x1130_52dc845d-ab66-4c5b-a6da-41a084bd133e.png",
-        "overlay_opacity": 40,
+        "overlay_opacity": 60,
         "content_position": "left",
         "eyebrow": "Induction speaker stand",
         "heading": "Set your phone down. The sound comes on.",
